@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://usman-mahmood-portfolio.vercel.app/sitemap.xml
