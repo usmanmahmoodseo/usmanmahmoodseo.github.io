@@ -8,8 +8,8 @@ LinkedIn: https://www.linkedin.com/in/usman-mahmood-a5a490227/
 
 ## Pages
 - [Portfolio and case studies](https://usman-mahmood-portfolio.vercel.app/): case studies with Google Search Console results, LinkedIn recommendations, experience and FAQ
-- [SEO expert in Islamabad](https://usman-mahmood-portfolio.vercel.app/seo-expert-islamabad/): SEO services for Islamabad businesses and software houses
-- [SEO expert in Rawalpindi](https://usman-mahmood-portfolio.vercel.app/seo-expert-rawalpindi/): local SEO and Google Maps for Rawalpindi businesses
+- [SEO services in Islamabad](https://usman-mahmood-portfolio.vercel.app/seo-expert-islamabad/): local SEO and Google Maps, technical SEO, e-commerce and AI search for Islamabad businesses and software houses; pricing ranges, process and FAQ
+- [SEO services in Rawalpindi](https://usman-mahmood-portfolio.vercel.app/seo-expert-rawalpindi/): Google Business Profile, local SEO and online stores for Rawalpindi shops, clinics and schools; pricing ranges, hiring checklist and FAQ
 
 ## Selected results
 - Saleemi Book Depot (Shopify, Pakistan): search clicks up 108% in 6 months, 18.4K to 38.2K
