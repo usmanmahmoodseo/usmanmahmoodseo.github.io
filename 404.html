@@ -6,8 +6,9 @@
 <title>Page not found | Usman Mahmood</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;600&display=swap">
-<style>*,*::before,*::after{box-sizing:border-box}
+
+<style>@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage-grotesque.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}@font-face{font-family:"Inter";src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}@font-face{font-family:"JetBrains Mono";src:url(/fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
 :root{--bg:#F5F6F3;--surface:#fff;--ink:#14201B;--muted:#58675F;--line:#DBE0DB;--accent:#0A7A4B;--accent-ink:#fff;--accent-soft:#E2F0E8;
 --fd:"Bricolage Grotesque","Inter",system-ui,sans-serif;--fb:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--fm:"JetBrains Mono",ui-monospace,Menlo,monospace}
 @media (prefers-color-scheme:dark){:root{--bg:#0D1411;--surface:#141D19;--ink:#E8EFEA;--muted:#9AABA2;--line:#26332D;--accent:#4ADE9C;--accent-ink:#06140D;--accent-soft:#163226;color-scheme:dark}}
@@ -54,5 +55,12 @@ footer{margin:64px 0 0;padding:28px 0 44px;border-top:1px solid var(--line);font
 <p class="lede" style="margin-top:16px;color:var(--muted)">The link may be old or mistyped. These pages will get you where you need to go:</p>
 <div class="cta"><a class="btn p" href="/">Portfolio and case studies</a><a class="btn" href="/seo-expert-islamabad/">SEO in Islamabad</a><a class="btn" href="/seo-expert-rawalpindi/">SEO in Rawalpindi</a></div>
 </main>
-<footer><span>Usman Mahmood, SEO Manager</span><span><a href="https://wa.me/923017066678">WhatsApp</a> · <a href="mailto:usmanmahmood.seo@gmail.com">usmanmahmood.seo@gmail.com</a></span></footer>
-</div></body></html>
+<footer><span>Usman Mahmood, SEO Manager</span><span><a href="https://wa.me/923017066678">WhatsApp</a> · <a href="#contact" data-em data-u="usmanmahmood.seo" data-d="gmail.com">usmanmahmood.seo [at] gmail.com</a></span></footer>
+</div><script>(function(){function t(n,p){try{gtag('event',n,p)}catch(e){}}
+function em(){document.querySelectorAll('[data-em]').forEach(function(a){var m=a.getAttribute('data-u')+'@'+a.getAttribute('data-d');a.setAttribute('href','mailto:'+m);if(a.textContent.indexOf('[at]')>-1)a.textContent=m})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',em);else em();
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href],.copy');if(!a)return;
+if(a.classList.contains('copy')){t('contact_copy',{field:a.getAttribute('data-copy'),page_path:location.pathname});return}
+var h=a.getAttribute('href')||'',p={link_url:h.split('?')[0],page_path:location.pathname};
+if(/wa\.me|whatsapp\.com/.test(h))t('whatsapp_click',p);else if(h.indexOf('tel:')===0)t('phone_click',p);else if(h.indexOf('mailto:')===0)t('email_click',p);else if(/linkedin\.com/.test(h))t('linkedin_click',p)},true)})();</script>
+</body></html>
