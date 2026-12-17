@@ -1054,7 +1054,7 @@ details[open] .chip{animation:pop .35s ease both;animation-delay:calc(var(--i,0)
         <p class="intro">For SEO work, a website build or a team role, send a message or use any detail on the right.</p>
         <label class="label" for="msg" style="display:block;margin-top:24px">Your message</label>
         <textarea id="msg" rows="4">Hi Usman, I would like to talk about SEO for my website.</textarea>
-        <a class="btn primary wa" id="wa" href="https://wa.me/923017066678" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <div class="wa-btns" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><a class="btn primary" id="wa" href="https://wa.me/923017066678" target="_blank" rel="noopener">WhatsApp +92 301 7066678</a><a class="btn ghost" id="wa2" href="https://wa.me/923008713322" target="_blank" rel="noopener">WhatsApp +92 300 8713322</a></div>
         <p class="hint">Opens WhatsApp in a new tab with your message filled in.</p>
       </div>
       <div class="rows">
@@ -1083,7 +1083,7 @@ details[open] .chip{animation:pop .35s ease both;animation-delay:calc(var(--i,0)
       </div>
       <div>
         <h3 class="label">Get in touch</h3>
-        <ul><li><a href="#contact">Send a message</a></li><li><a href="https://www.linkedin.com/in/usman-mahmood-a5a490227/" target="_blank" rel="noopener">LinkedIn</a></li><li>+92 301 7066678</li><li>+92 300 8713322</li></ul>
+        <ul><li><a href="#contact">Send a message</a></li><li><a href="https://www.linkedin.com/in/usman-mahmood-a5a490227/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://wa.me/923017066678" target="_blank" rel="noopener">WhatsApp +92 301 7066678</a></li><li><a href="https://wa.me/923008713322" target="_blank" rel="noopener">WhatsApp +92 300 8713322</a></li></ul>
       </div>
     </div>
     <p class="foot-base">Usman Mahmood, SEO Manager, Islamabad, Pakistan. Updated December 2026.</p>
@@ -1172,8 +1172,8 @@ details[open] .chip{animation:pop .35s ease both;animation-delay:calc(var(--i,0)
     root.addEventListener('mouseenter',function(){root.classList.remove('cur-hide')});
   }
   /* whatsapp composer */
-  var msg=document.getElementById('msg'),wa=document.getElementById('wa');
-  if(msg&&wa){var upd=function(){wa.href='https://wa.me/923017066678?text='+encodeURIComponent(msg.value.trim())};msg.addEventListener('input',upd);upd()}
+  var msg=document.getElementById('msg'),wa=document.getElementById('wa'),wa2=document.getElementById('wa2');
+  if(msg&&wa){var upd=function(){var q='?text='+encodeURIComponent(msg.value.trim());wa.href='https://wa.me/923017066678'+q;if(wa2)wa2.href='https://wa.me/923008713322'+q};msg.addEventListener('input',upd);upd()}
   /* copy buttons */
   document.querySelectorAll('.copy').forEach(function(b){
     b.addEventListener('click',function(){
